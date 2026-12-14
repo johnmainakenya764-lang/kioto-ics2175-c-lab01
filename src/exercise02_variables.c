@@ -2,25 +2,25 @@
  * ICS 2175 - Introduction to Computer Programming
  * Laboratory 01 - Exercise 02: Variables and Data Types
  *
- * Student Name: TODO
- * Registration Number: TODO
- *
- * Instructions:
- *   - Declare and initialise one int, one float, one double and one char.
- *   - Use meaningful variable names.
- *   - Display each value with the correct printf format specifier.
+ * Student Name: John Maina Macharia
+ * Registration Number: ENB211-0011/2023
  */
 
 #include <stdio.h>
 
 int main(void)
 {
-    /* TODO: Declare and initialise an int variable */
-    /* TODO: Declare and initialise a float variable */
-    /* TODO: Declare and initialise a double variable */
-    /* TODO: Declare and initialise a char variable */
+    // Declare and initialise variables
+    int age = 22;
+    float height = 1.75f;
+    double fees = 85000.50;
+    char grade = 'A';
 
-    /* TODO: Print each value with a label and the correct format specifier */
+    // Display each variable
+    printf("Age: %d years\n", age);
+    printf("Height: %.2f metres\n", height);
+    printf("Fees: %.2lf KSh\n", fees);
+    printf("Grade: %c\n", grade);
 
     return 0;
 }
